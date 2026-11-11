@@ -1,5 +1,23 @@
 [
   {
+    "recall_number": "laubs-feeding-cubing-inc-voluntary-recalls-grade-mini-hay-cubes-because-potential-clostridium",
+    "reason_for_recall": "Potential to be contaminated with Clostridium Botulinum",
+    "status": "Ongoing",
+    "distribution_pattern": "",
+    "product_description": "Laub’s Feeding & Cubing — Grade A Mini Hay Cubes",
+    "report_date": "2026-11-10",
+    "classification": "Class I",
+    "severity": "DANGER",
+    "brand_name": "Laub’s Feeding & Cubing",
+    "recalling_firm": "Laub’s Feeding & Cubing",
+    "pet_type": "both",
+    "city": "",
+    "state": "",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "recall_initiation_date": "20261110",
+    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/laubs-feeding-cubing-inc-voluntary-recalls-grade-mini-hay-cubes-because-potential-clostridium"
+  },
+  {
     "recall_number": "wedgewood-pharmacy-issues-recall-certain-compounded-veterinary-medications-within-expiry-due",
     "reason_for_recall": "Potential Potency Issues",
     "status": "Ongoing",
@@ -160,23 +178,5 @@
     "voluntary_mandated": "Voluntary: Firm initiated",
     "recall_initiation_date": "20260625",
     "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/revival-animal-health-llc-voluntarily-recalls-canine-and-gm-milk-replacers-due-low-or-elevated"
-  },
-  {
-    "recall_number": "go-raw-llc-expands-voluntary-recall-include-one-lot-steves-real-food-freeze-dried-chicken-recipe-due",
-    "reason_for_recall": "May contain low levels of thiamine (Vitamin B1)",
-    "status": "Ongoing",
-    "distribution_pattern": "",
-    "product_description": "Steve’s Real Food — Freeze Dried Chicken Recipe Cat and Dog Food",
-    "report_date": "2026-06-08",
-    "classification": "Class II",
-    "severity": "WARNING",
-    "brand_name": "Steve’s Real Food",
-    "recalling_firm": "Go Raw, LLC.",
-    "pet_type": "both",
-    "city": "",
-    "state": "",
-    "voluntary_mandated": "Voluntary: Firm initiated",
-    "recall_initiation_date": "20260608",
-    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/go-raw-llc-expands-voluntary-recall-include-one-lot-steves-real-food-freeze-dried-chicken-recipe-due"
   }
 ]
