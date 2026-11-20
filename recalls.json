@@ -1,5 +1,23 @@
 [
   {
+    "recall_number": "ridley-block-operations-recalls-batch-crystalyxrhe-20-beef-cattle-and-bison-due-excess-levels-non",
+    "reason_for_recall": "Levels of non-protein nitrogen (NPN) from urea that are high enough to cause adverse health effects in cattle, including death.",
+    "status": "Ongoing",
+    "distribution_pattern": "",
+    "product_description": "Crystalyx — Crystalyx HE-20%",
+    "report_date": "2026-11-20",
+    "classification": "Class II",
+    "severity": "WARNING",
+    "brand_name": "Crystalyx",
+    "recalling_firm": "Ridley Block Operations",
+    "pet_type": "both",
+    "city": "",
+    "state": "",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "recall_initiation_date": "20261120",
+    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ridley-block-operations-recalls-batch-crystalyxrhe-20-beef-cattle-and-bison-due-excess-levels-non"
+  },
+  {
     "recall_number": "laubs-feeding-cubing-inc-voluntary-recalls-grade-mini-hay-cubes-because-potential-clostridium",
     "reason_for_recall": "Potential to be contaminated with Clostridium Botulinum",
     "status": "Ongoing",
@@ -160,23 +178,5 @@
     "voluntary_mandated": "Voluntary: Firm initiated",
     "recall_initiation_date": "20260702",
     "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/voluntary-recall-two-lots-pedigreer-can-high-protein-chopped-chicken-duck-flavor-wet-dog-food-due"
-  },
-  {
-    "recall_number": "revival-animal-health-llc-voluntarily-recalls-canine-and-gm-milk-replacers-due-low-or-elevated",
-    "reason_for_recall": "Variable levels of Vitamin D",
-    "status": "Ongoing",
-    "distribution_pattern": "",
-    "product_description": "Breeder’s Edge, Shelter’s Choice — Canine milk replacer",
-    "report_date": "2026-06-25",
-    "classification": "Class II",
-    "severity": "WARNING",
-    "brand_name": "Breeder’s Edge, Shelter’s Choice",
-    "recalling_firm": "Revival Animal Health",
-    "pet_type": "dog",
-    "city": "",
-    "state": "",
-    "voluntary_mandated": "Voluntary: Firm initiated",
-    "recall_initiation_date": "20260625",
-    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/revival-animal-health-llc-voluntarily-recalls-canine-and-gm-milk-replacers-due-low-or-elevated"
   }
 ]
