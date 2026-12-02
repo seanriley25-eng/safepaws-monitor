@@ -1,5 +1,23 @@
 [
   {
+    "recall_number": "dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection",
+    "reason_for_recall": "Due to a Potential Presence of Particulate Matter",
+    "status": "Ongoing",
+    "distribution_pattern": "",
+    "product_description": "Tzed — Tiletamine and zolazepam for injection, 100mg/mL, 5 mL vials",
+    "report_date": "2026-12-01",
+    "classification": "Class II",
+    "severity": "WARNING",
+    "brand_name": "Tzed",
+    "recalling_firm": "Dechra Veterinary Products, LLC",
+    "pet_type": "both",
+    "city": "",
+    "state": "",
+    "voluntary_mandated": "Voluntary: Firm initiated",
+    "recall_initiation_date": "20261201",
+    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/dechra-veterinary-products-llc-recalls-eighteen-lots-tzedr-tiletamine-and-zolazepam-a11for-injection"
+  },
+  {
     "recall_number": "ocpp-llc-voluntarily-removes-oc-raw-freeze-dried-chicken-hearts-market-because-potential-health-risk",
     "reason_for_recall": "Potential to be contaminated with Salmonella",
     "status": "Ongoing",
@@ -160,23 +178,5 @@
     "voluntary_mandated": "Voluntary: Firm initiated",
     "recall_initiation_date": "20260821",
     "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fromm-family-foods-voluntarily-recalls-turkey-pate-wet-food-dogs-and-diner-classic-milos-meatloaf"
-  },
-  {
-    "recall_number": "updated-omas-pride-voluntarily-recalls-one-lot-woof-complete-canine-chicken-recipe-6-lb-bag-because",
-    "reason_for_recall": "Contaminated with Salmonella",
-    "status": "Ongoing",
-    "distribution_pattern": "",
-    "product_description": "Oma’s Pride — Canine Food",
-    "report_date": "2026-08-17",
-    "classification": "Class I",
-    "severity": "DANGER",
-    "brand_name": "Oma’s Pride",
-    "recalling_firm": "Miller Foods, Inc.",
-    "pet_type": "dog",
-    "city": "",
-    "state": "",
-    "voluntary_mandated": "Voluntary: Firm initiated",
-    "recall_initiation_date": "20260817",
-    "source_url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/updated-omas-pride-voluntarily-recalls-one-lot-woof-complete-canine-chicken-recipe-6-lb-bag-because"
   }
 ]
